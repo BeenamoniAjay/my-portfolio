@@ -1042,3 +1042,13 @@ a {
         font-size: 22px;
     }
 }
+
+<div class="about-layout">
+    <div class="about-main">
+        <!-- About text -->
+    </div>
+
+    <div class="about-side">
+        <!-- Four information cards -->
+    </div>
+</div>
